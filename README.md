@@ -1,5 +1,7 @@
 # 微信聊天记录「单文件离线 HTML」改造手册（AI 接管版）
 
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 > **用途**：把微信聊天记录导出目录（每个群/联系人一个 HTML + `media/` 文件夹）改造为**单个 HTML 文件**——消息、图片、表情（含动图）、语音、文件附件全部内嵌，双击即开、完全离线、不依赖任何外部目录，且保留搜索、日期跳转、灯箱、主题、虚拟滚动等增强功能。
 >
 > **读者**：后续接手此任务的 AI / 开发者。读完本手册 + 查看 `tools/` 源码即可继续。
@@ -525,3 +527,11 @@ media/
 - **MEDIA_META / MEDIA_CHUNKS / MEDIA_CHUNK_STARTS**：媒体内嵌三件套（位置元数据 / base64 分块数据 / 块起点索引）。
 - **HEIGHTS_DATA**：每条消息的精确像素高度数组，用于精确滚动映射。
 - **视觉锚定补偿**：窗口重建后按“同一条消息屏幕位置不变”调整 scrollTop，消除重建抖动。
+
+---
+
+## 13. 许可证
+
+本项目采用 [MIT](LICENSE) 协议，© 2026 Elio_317。
+
+`tools/` 下的构建/验证脚本是在本项目开发过程中由 AI 辅助生成并整理的（见提交说明 "Add AI-takeover build & verification toolchain"），随仓库一并以 MIT 授权。仓库不包含任何聊天内容、联系人信息，也不包含 echotrace 本体；echotrace 仅作为导出工具在文档中被提及，其版权归其原作者。
