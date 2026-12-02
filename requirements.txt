@@ -1,0 +1,2 @@
+# 仅需 Pillow；Node.js 使用内置模块，无需 npm 安装
+Pillow>=10.0
